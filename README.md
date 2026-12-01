@@ -127,10 +127,6 @@ footer {
   </nav>
 </header>
 
-<div class="hero">
-  <img src="profile.jpg"
-       alt="Mourita's portrait"
-       class="profile">
 
   <h2>Mourita Afrin Alam</h2>
   <p>A little world of my own.</p>
