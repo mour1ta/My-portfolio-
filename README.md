@@ -130,7 +130,6 @@ footer {
 
   <h2>Mourita Afrin Alam</h2>
   <p>A little world of my own.</p>
-</div>
 
 <section id="introduction">
   <h2>Introduction</h2>
